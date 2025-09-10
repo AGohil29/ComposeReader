@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "101956733480",
+    "project_id": "composereader-a605d",
+    "storage_bucket": "composereader-a605d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101956733480:android:1f77892ee053c7dbf3431d",
+        "android_client_info": {
+          "package_name": "com.arun.composereader"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSbqWuLOKKrBMbktyJDc0lBuQgUTCx848"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
